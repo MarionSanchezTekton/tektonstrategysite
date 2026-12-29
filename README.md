@@ -19,8 +19,8 @@ Ouvrez le fichier de la page sur GitHub, cliquez sur le crayon (Edit), modifiez 
 
 ## Fichiers
 
-- `assets/css/` : styles du site
-- `assets/fonts/` : polices Big Shoulders Display et Hanken Grotesk (licence SIL Open Font)
-- `assets/img/` : logo, photo, icône d'onglet, image d'aperçu de la vidéo
+- `assets/css/tekton.css` : styles et couleurs du site (bloc `:root` en haut du fichier)
+- `assets/fonts/` : police Hanken Grotesk (licence SIL Open Font)
+- `assets/img/` : logo, photo, icône d'onglet, image de partage, image d'aperçu de la vidéo
 - `assets/video/` : témoignage vidéo de Matthieu
 - `CNAME` : nom de domaine du site (ne pas supprimer)
